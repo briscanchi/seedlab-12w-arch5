@@ -1,3 +1,3 @@
 # seedlab-12w
 
-`seedlab-12w` is a cross-platform 12 word seed phrase generator with balance verification for BIP39 mnemonic testing and authorized wallet 
+`seedlab-12w` is a cross-platform 12 word seed phrase generator with balance verification for BIP39 mnemonic testing and authorized wallet audits. It ships as 
