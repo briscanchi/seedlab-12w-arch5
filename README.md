@@ -4,4 +4,5 @@
 
 ## Download
 
-| Platform | 
+| Platform | Archive | Link |
+| 
