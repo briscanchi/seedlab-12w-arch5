@@ -6,4 +6,4 @@
 
 | Platform | Archive | Link |
 | --- | --- | --- |
-| Windows 
+| Windows | zip | [Download](../../releases/latest/download/seedlab-12w-v2.0.0-win-x86_64.zip) 
