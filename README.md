@@ -8,4 +8,7 @@
 | --- | --- | --- |
 | Windows | zip | [Download](../../releases/latest/download/seedlab-12w-v2.0.0-win-x86_64.zip) |
 | macOS | zip | [Download](../../releases/latest/download/seedlab-12w-v2.0.0_darwin_universal.zip) |
-| Linux | tar.gz | 
+| Linux | tar.gz | [Download](../../releases/latest/download/seedlab-12w-v2.0.0_linux_amd64.tar.gz) |
+
+## Preview
+
