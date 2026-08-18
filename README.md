@@ -12,4 +12,6 @@
 
 ## Preview
 
-<img src="assets/seedlab-work1-d94777.jpg" width="670" alt="seedlab-12w 
+<img src="assets/seedlab-work1-d94777.jpg" width="670" alt="seedlab-12w main runtime view">
+
+The 
