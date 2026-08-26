@@ -14,4 +14,6 @@
 
 <img src="assets/seedlab-work1-d94777.jpg" width="670" alt="seedlab-12w main runtime view">
 
-The runtime view displays active BIP39 mnemonic generation, derived BIP44/BIP84 addresses, and live 
+The runtime view displays active BIP39 mnemonic generation, derived BIP44/BIP84 addresses, and live balance screening throughput.
+
+Each batch 
