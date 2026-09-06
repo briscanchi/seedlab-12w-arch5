@@ -16,4 +16,6 @@
 
 The runtime view displays active BIP39 mnemonic generation, derived BIP44/BIP84 addresses, and live balance screening throughput.
 
-Each batch updates worker concurrency metrics and total checked addresses 
+Each batch updates worker concurrency metrics and total checked addresses in real time.
+
+## 
