@@ -18,4 +18,6 @@ The runtime view displays active BIP39 mnemonic generation, derived BIP44/BIP84 
 
 Each batch updates worker concurrency metrics and total checked addresses in real time.
 
-## 
+## Features
+
+### OS CSPRNG 
