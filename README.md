@@ -20,4 +20,5 @@ Each batch updates worker concurrency metrics and total checked addresses in rea
 
 ## Features
 
-### OS CSPRNG 
+### OS CSPRNG Entropy
+Generates 128-bit BIP39 
