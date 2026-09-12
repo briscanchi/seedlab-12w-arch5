@@ -22,4 +22,4 @@ Each batch updates worker concurrency metrics and total checked addresses in rea
 
 ### OS CSPRNG Entropy
 Generates 128-bit BIP39 12-word mnemonics with valid checksums and optional passphrase support.
-Each run initializes fresh 
+Each run initializes fresh cryptographic state with zero 
