@@ -24,4 +24,5 @@ Each batch updates worker concurrency metrics and total checked addresses in rea
 Generates 128-bit BIP39 12-word mnemonics with valid checksums and optional passphrase support.
 Each run initializes fresh cryptographic state with zero weak PRNG seeding.
 
-### Multi-Chain BIP44, BIP49, and 
+### Multi-Chain BIP44, BIP49, and BIP84
+Derives Bitcoin (Legacy, 
