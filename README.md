@@ -26,4 +26,6 @@ Each run initializes fresh cryptographic state with zero weak PRNG seeding.
 
 ### Multi-Chain BIP44, BIP49, and BIP84
 Derives Bitcoin (Legacy, P2SH-SegWit, Native SegWit), Ethereum, Litecoin, Dogecoin, and BSC addresses in one pass.
-Supports configurable derivation depth and 
+Supports configurable derivation depth and hardened account indices.
+
+### 
