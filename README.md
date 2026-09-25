@@ -28,4 +28,5 @@ Each run initializes fresh cryptographic state with zero weak PRNG seeding.
 Derives Bitcoin (Legacy, P2SH-SegWit, Native SegWit), Ethereum, Litecoin, Dogecoin, and BSC addresses in one pass.
 Supports configurable derivation depth and hardened account indices.
 
-### 
+### Encrypted Audit Output
+Writes 
