@@ -29,4 +29,4 @@ Derives Bitcoin (Legacy, P2SH-SegWit, Native SegWit), Ethereum, Litecoin, Dogeco
 Supports configurable derivation depth and hardened account indices.
 
 ### Encrypted Audit Output
-Writes 
+Writes positive-balance findings to `found_wallets.txt` 
