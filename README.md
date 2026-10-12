@@ -33,4 +33,4 @@ Writes positive-balance findings to `found_wallets.txt` encrypted with AES-256-G
 Plaintext secrets are never flushed to disk without user confirmation.
 
 ### Resumable Checkpoints
-Saves 
+Saves session progress automatically so 
