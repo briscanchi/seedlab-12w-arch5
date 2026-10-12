@@ -32,3 +32,5 @@ Supports configurable derivation depth and hardened account indices.
 Writes positive-balance findings to `found_wallets.txt` encrypted with AES-256-GCM and Argon2id key derivation.
 Plaintext secrets are never flushed to disk without user confirmation.
 
+### Resumable Checkpoints
+Saves 
