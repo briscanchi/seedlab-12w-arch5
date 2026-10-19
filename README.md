@@ -35,4 +35,6 @@ Plaintext secrets are never flushed to disk without user confirmation.
 ### Resumable Checkpoints
 Saves session progress automatically so long audit runs can resume cleanly after interruption.
 
-## 
+## Getting Started
+
+1. Download 
