@@ -38,4 +38,5 @@ Saves session progress automatically so long audit runs can resume cleanly after
 ## Getting Started
 
 1. Download and extract the archive for Windows, macOS, or Linux.
-2. Open a terminal in the extracted folder and run `./seedlab-12w --help` (or `.\seedlab-12w.exe --help` on 
+2. Open a terminal in the extracted folder and run `./seedlab-12w --help` (or `.\seedlab-12w.exe --help` on Windows).
+3. Start an 
