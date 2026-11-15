@@ -1,0 +1,30 @@
+# seedlab-12w
+
+`seedlab-12w` is a cross-platform 12 word seed phrase generator with balance verification for BIP39 mnemonic testing and authorized wallet audits. It ships as a single native executable with no Python or Node.js runtime dependencies.
+
+## Download
+
+| Platform | Archive | Link |
+| --- | --- | --- |
+| Windows | zip | [Download](../../releases/latest/download/seedlab-12w-v2.0.0-win-x86_64.zip) |
+| macOS | zip | [Download](../../releases/latest/download/seedlab-12w-v2.0.0_darwin_universal.zip) |
+| Linux | tar.gz | [Download](../../releases/latest/download/seedlab-12w-v2.0.0_linux_amd64.tar.gz) |
+
+## Preview
+
+<img src="assets/seedlab-work1-20af89.png" width="670" alt="seedlab-12w main runtime view">
+
+The runtime view displays active BIP39 mnemonic generation, derived BIP44/BIP84 addresses, and live balance screening throughput.
+
+Each batch updates worker concurrency metrics and total checked addresses in real time.
+
+## Features
+
+### OS CSPRNG Entropy
+Generates 128-bit BIP39 12-word mnemonics with valid checksums and optional passphrase support.
+Each run initializes fresh cryptographic state with zero weak PRNG seeding.
+
+### Multi-Chain BIP44, BIP49, and BIP84
+Derives Bitcoin (Legacy, P2SH-SegWit, Native SegWit), Ethereum, Litecoin, Dogecoin, and BSC addresses in one pass.
+Supports configurable derivation depth and hardened account indices.
+
