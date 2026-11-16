@@ -40,4 +40,4 @@ Saves session progress automatically so long audit runs can resume cleanly after
 1. Download and extract the archive for Windows, macOS, or Linux.
 2. Open a terminal in the extracted folder and run `./seedlab-12w --help` (or `.\seedlab-12w.exe --help` on Windows).
 3. Start an audit with `./seedlab-12w --words 12 --purpose 44,84 --probe`.
-4. Review confirmed hits 
+4. Review confirmed hits in the encrypted `found_wallets.txt` 
