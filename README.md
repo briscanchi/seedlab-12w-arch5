@@ -42,4 +42,7 @@ Saves session progress automatically so long audit runs can resume cleanly after
 3. Start an audit with `./seedlab-12w --words 12 --purpose 44,84 --probe`.
 4. Review confirmed hits in the encrypted `found_wallets.txt` log.
 
-See [docs/quickstart.md](docs/quickstart.md) for deterministic test-vector flags and Linux 
+See [docs/quickstart.md](docs/quickstart.md) for deterministic test-vector flags and Linux `ulimit` tuning.
+
+## Screenshots
+
