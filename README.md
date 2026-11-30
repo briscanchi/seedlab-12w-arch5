@@ -48,4 +48,4 @@ See [docs/quickstart.md](docs/quickstart.md) for deterministic test-vector flags
 
 | Runtime | Output |
 | --- | --- |
-| <img 
+| <img src="assets/seedlab-work2-5ec888.webp" width="340" alt="seedlab-12w Linux"> 
