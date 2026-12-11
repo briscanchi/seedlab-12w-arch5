@@ -51,4 +51,4 @@ See [docs/quickstart.md](docs/quickstart.md) for deterministic test-vector flags
 | <img src="assets/seedlab-work2-5ec888.webp" width="340" alt="seedlab-12w Linux"> | <img src="assets/seedlab-work3-8ac972.jpg" width="360" alt="seedlab-12w macOS"> |
 | <img src="assets/seedlab-result1-c2e1be.jpg" width="350" alt="seedlab-12w positive balance log"> | |
 
-Left: multi-path derivation status. 
+Left: multi-path derivation status. Right: confirmed balance match 
