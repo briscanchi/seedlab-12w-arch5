@@ -55,4 +55,4 @@ Left: multi-path derivation status. Right: confirmed balance match written to th
 
 ## Limitations
 
-Entropy generation and key derivation execute locally offline; balance 
+Entropy generation and key derivation execute locally offline; balance checks require network access 
