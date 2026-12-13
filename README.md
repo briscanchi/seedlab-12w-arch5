@@ -55,4 +55,4 @@ Left: multi-path derivation status. Right: confirmed balance match written to th
 
 ## Limitations
 
-Entropy 
+Entropy generation and key derivation 
