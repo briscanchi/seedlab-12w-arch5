@@ -59,4 +59,4 @@ Entropy generation and key derivation execute locally offline; balance checks re
 
 Use exclusively for cryptographic research, deterministic test vectors, and wallets you own or are authorized to audit.
 
-Released 
+Released under the [MIT License](LICENSE).
